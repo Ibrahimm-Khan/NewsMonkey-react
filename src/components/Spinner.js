@@ -1,6 +1,5 @@
-import React, { Component } from 'react'
-export class Spinner extends Component {
-  render() {
+import React from 'react'
+export default function Spinner () {
     return (
       <div class="d-flex justify-content-center my-3">
            <div className="spinner-border text-primary" role="status">
@@ -8,6 +7,5 @@ export class Spinner extends Component {
 </div> 
 </div>
     )
-  }
 }
-export default Spinner
+

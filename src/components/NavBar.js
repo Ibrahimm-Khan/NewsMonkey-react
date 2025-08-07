@@ -1,8 +1,7 @@
-import React, { Component } from 'react'
+import React from 'react'
 import { Link } from 'react-router-dom' 
 
-export class NavBar extends Component {
-  render() {
+export default function  NavBar () {
     return (
       <div>
          <nav className="navbar navbar-expand-lg bg-body-tertiary fixed-top"  data-bs-theme="dark">
@@ -27,6 +26,6 @@ export class NavBar extends Component {
 </nav>
       </div>
     )
-  }
+ 
 }
-export default NavBar
+
